@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:url("static/bg1.png") center/cover no-repeat;
+    animation: zoom 15s infinite alternate;
+}
+
+@keyframes zoom{
+    from{background-size:110%;}
+    to{background-size:120%;}
+}
+
+.container{
+    width:400px;
+    background:#F28C28;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    animation: fade 1s ease;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(-20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.logo{
+    width:260px;
+    margin-bottom:15px;
+}
+
+h2{color:white; margin-bottom:10px;}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#C75B12;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#A6480A;
+    transform:translateY(-2px);
+}
+
+a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <img src="static/logo.png" class="logo">
+
+    <h2>Login</h2>
+
+    <form>
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <br>
+    <a href="create_account.html">Create Account</a>
+
+</div>
+
+</body>
+</html>
